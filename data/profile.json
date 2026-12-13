@@ -1,0 +1,69 @@
+{
+  "personalInfo": {
+    "fullName": "Lokmane Lallouche",
+    "title": "I am a software developer with a dual degree in Information and Web Systems. I build practical software for web and Android, with a strong interest in data and research.",
+    "photo": "profile.jpg",
+    "phone": "(+213) 542090730",
+    "email": "lallouchelokmane1@gmail.com",
+    "website": "https://LokmaneL.com",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/in/lokmane01",
+      "github": "https://github.com/Lokmane01"
+    }
+  },
+  "services": [
+    {
+      "id": "backend",
+      "title": "Backend Development",
+      "description": "I design and build backend systems and APIs that are fast, reliable, and easy to maintain.",
+      "skills": [
+        "PHP",
+        "Laravel",
+        "ExpressJS",
+        "OracleDB",
+        "MySQL",
+        "Redis",
+        "MongoDB",
+        "Microservices",
+        "Axon Server",
+        "Event Sourcing",
+        "CQRS"
+      ]
+    },
+    {
+      "id": "frontend",
+      "title": "Frontend Development",
+      "description": "I transform designs into responsive, interactive web interfaces.",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Angular",
+        "Bootstrap"
+      ]
+    },
+    {
+      "id": "android",
+      "title": "Android Development",
+      "description": "I build native Android applications with clean architecture and engaging user experiences.",
+      "skills": [
+        "Android Studio",
+        "Java",
+        "XML",
+        "Unit testing (JUnit)",
+        "Firebase"
+      ]
+    },
+    {
+      "id": "automation",
+      "title": "Automation",
+      "description": "I create automated workflows, mobile test scripts, and data extraction tools.",
+      "skills": [
+        "Python",
+        "Appium Automation",
+        "Web Scraping",
+        "Prompt Engineering"
+      ]
+    }
+  ]
+}

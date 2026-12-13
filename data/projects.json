@@ -1,0 +1,86 @@
+{
+  "personal": [
+    {
+      "title": "Mobile Automation & Cloud Phone Management",
+      "period": "October 2025 - Present",
+      "photos": [
+        "android_automation.jpeg"
+      ],
+      "skills": [
+        "Python",
+        "Appium",
+        "REST API",
+        "ADB",
+        "scrcpy",
+        "XPath",
+        "UIAutomator2"
+      ]
+    },
+    {
+      "title": "LKgamer — Android Mobile App & Backend",
+      "period": "July 2021 - Present",
+      "link":"https://play.google.com/store/apps/details?id=com.lk.lkgamer",
+      "photos": [
+        "lkgamer.jpeg"
+      ],
+      "skills": [
+        "Android Studio",
+        "Java",
+        "XML",
+        "PHP",
+        "Laravel",
+        "REST API",
+        "Firebase Authentication",
+        "Google AdMob",
+        "Unity Ads",
+        "Meta Monetization Manager",
+        "Google Ads"
+      ]
+    }
+  ],
+  "academic": [
+    {
+      "title": "Private School Management Web Platform",
+      "period": "2023",
+      "link":"https://github.com/Lokmane01/3cs_project_ms3",
+      "photos": [
+        "school_platform.jpeg"
+      ],
+      "skills": [
+        "Angular",
+        "ExpressJS",
+        "Axon Server",
+        "MongoDB",
+        "Microservices"
+      ]
+    },
+    {
+      "title": "End-of-Studies Project (PFE) Management Web Platform",
+      "period": "2022",
+      "photos": [
+        "pfe_management_platform.jpeg"
+      ],
+      "skills": [
+        "Laravel",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "MySQL"
+      ]
+    },
+    {
+      "title": "Restaurant Management Mobile Application",
+      "period": "2021",
+      "link":"https://github.com/Lokmane01/ResTop_Admin",
+      "photos": [
+        "restaurant_app.jpeg"
+      ],
+      "skills": [
+        "Android Studio",
+        "Java",
+        "XML",
+        "Firebase"
+      ]
+    }
+  ]
+}
